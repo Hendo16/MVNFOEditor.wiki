@@ -1,11 +1,9 @@
-# Authentication
-
 MVNFOManager has built-in support for two streaming services - YouTube Music and Apple Music. It also supports authentication for both services, however it's important to note that it is **not** required to authenticate YouTube Music requests.
 
-## Apple Music
+# Apple Music
 Authentication is **required** to use Apple Music with the application
 
-### Media User Token
+## Media User Token
 You'll be prompted to provide an Apple Music token when you start the app
 
 <img width="300" alt="Apple Music Token Prompt" src="https://github.com/user-attachments/assets/540aacbb-10aa-4c06-97b9-b4bb90a5e404"/>
@@ -22,7 +20,7 @@ There will be a filter box - search for the keyword 'token' and you will see a '
 This is the token that you provide to MVNFOManager - simply paste it into the initial box and Submit.
 
 
-### Widevine Device Files
+## Widevine Device Files
 Given that Apple Music is protected by Widevine L3, it is necessary to provide valid device files so that MVNFOEditor can decrypt the downloaded files.
 The required files are
 - device_client_id_blob (otherwise known as client_id.bin)
