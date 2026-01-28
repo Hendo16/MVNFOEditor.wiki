@@ -1,4 +1,5 @@
-## Apple Music
+Authentication is **required** to use Apple Music with the application
+
 ### Media User Token
 You'll be prompted to provide an Apple Music token when you start the app
 
